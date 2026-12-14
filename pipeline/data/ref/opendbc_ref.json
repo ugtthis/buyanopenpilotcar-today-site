@@ -5,10 +5,11 @@
     "source": "CARS.md"
   },
   "stats": {
-    "total_cars": 1201,
+    "total_cars": 1217,
     "total_by_make": {
       "Acura": 47,
       "Audi": 50,
+      "BYD": 4,
       "CUPRA": 9,
       "Chevrolet": 12,
       "Chrysler": 16,
@@ -16,11 +17,11 @@
       "Ford": 73,
       "GMC": 4,
       "Genesis": 26,
-      "Honda": 135,
+      "Honda": 139,
       "Hyundai": 98,
       "Jeep": 11,
-      "Kia": 78,
-      "Lexus": 66,
+      "Kia": 80,
+      "Lexus": 67,
       "Lincoln": 10,
       "MAN": 13,
       "MG": 1,
@@ -32,8 +33,8 @@
       "Rivian": 6,
       "SEAT": 18,
       "Subaru": 49,
-      "Tesla": 14,
-      "Toyota": 148,
+      "Tesla": 17,
+      "Toyota": 150,
       "Volkswagen": 208,
       "comma": 0,
       "\u0160koda": 38
@@ -56,8 +57,8 @@
       "match_confidence": "extra_high",
       "matching_keywords": null,
       "support_level": {
-        "type": "community",
-        "link_anchor": "community"
+        "type": "upstream",
+        "link_anchor": "upstream"
       }
     },
     {
@@ -708,6 +709,28 @@
       "support_level": {
         "type": "upstream",
         "link_anchor": "upstream"
+      }
+    },
+    {
+      "name": "BYD Atto 3 2022-25",
+      "make": "BYD",
+      "model": "Atto 3",
+      "model_original": "Atto 3 2022-25",
+      "index_key": "byd_atto_3",
+      "variant_info": null,
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "package_requirements": "All",
+      "package_key_used": "All",
+      "match_confidence": "extra_high",
+      "matching_keywords": null,
+      "support_level": {
+        "type": "dashcam mode",
+        "link_anchor": "dashcam"
       }
     },
     {
@@ -2194,16 +2217,18 @@
       }
     },
     {
-      "name": "Honda Civic Hatchback 2022-24",
+      "name": "Honda Civic Hatchback 2022-26",
       "make": "Honda",
       "model": "Civic Hatchback",
-      "model_original": "Civic Hatchback 2022-24",
+      "model_original": "Civic Hatchback 2022-26",
       "index_key": "honda_civic_hatchback",
       "variant_info": null,
       "years": [
         2022,
         2023,
-        2024
+        2024,
+        2025,
+        2026
       ],
       "package_requirements": "All",
       "package_key_used": "All",
@@ -2392,17 +2417,18 @@
       }
     },
     {
-      "name": "Honda CR-V Hybrid 2023-26",
+      "name": "Honda CR-V Hybrid 2023-27",
       "make": "Honda",
       "model": "CR-V Hybrid",
-      "model_original": "CR-V Hybrid 2023-26",
+      "model_original": "CR-V Hybrid 2023-27",
       "index_key": "honda_cr_v_hybrid",
       "variant_info": null,
       "years": [
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "package_requirements": "All",
       "package_key_used": "All",
@@ -2776,8 +2802,27 @@
       "match_confidence": "extra_high",
       "matching_keywords": null,
       "support_level": {
-        "type": "community",
-        "link_anchor": "community"
+        "type": "upstream",
+        "link_anchor": "upstream"
+      }
+    },
+    {
+      "name": "Honda Prelude 2026",
+      "make": "Honda",
+      "model": "Prelude",
+      "model_original": "Prelude 2026",
+      "index_key": "honda_prelude",
+      "variant_info": null,
+      "years": [
+        2026
+      ],
+      "package_requirements": "All",
+      "package_key_used": "All",
+      "match_confidence": "extra_high",
+      "matching_keywords": null,
+      "support_level": {
+        "type": "upstream",
+        "link_anchor": "upstream"
       }
     },
     {
@@ -2802,10 +2847,10 @@
       }
     },
     {
-      "name": "Honda Ridgeline 2017-25",
+      "name": "Honda Ridgeline 2017-26",
       "make": "Honda",
       "model": "Ridgeline",
-      "model_original": "Ridgeline 2017-25",
+      "model_original": "Ridgeline 2017-26",
       "index_key": "honda_ridgeline",
       "variant_info": null,
       "years": [
@@ -2817,7 +2862,8 @@
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "package_requirements": "Honda Sensing",
       "package_key_used": "Honda Sensing",
@@ -2828,25 +2874,6 @@
       "support_level": {
         "type": "upstream",
         "link_anchor": "upstream"
-      }
-    },
-    {
-      "name": "Honda Ridgeline 2026",
-      "make": "Honda",
-      "model": "Ridgeline",
-      "model_original": "Ridgeline 2026",
-      "index_key": "honda_ridgeline",
-      "variant_info": null,
-      "years": [
-        2026
-      ],
-      "package_requirements": "All",
-      "package_key_used": "All",
-      "match_confidence": "extra_high",
-      "matching_keywords": null,
-      "support_level": {
-        "type": "community",
-        "link_anchor": "community"
       }
     },
     {
@@ -3984,6 +4011,27 @@
       }
     },
     {
+      "name": "Kia Ceed Plug-in Hybrid 2021",
+      "make": "Kia",
+      "model": "Ceed Plug-in Hybrid",
+      "model_original": "Ceed Plug-in Hybrid 2021",
+      "index_key": "kia_ceed_plug_in_hybrid",
+      "variant_info": null,
+      "years": [
+        2021
+      ],
+      "package_requirements": "Smart Cruise Control (SCC)",
+      "package_key_used": "Smart Cruise Control (SCC)",
+      "match_confidence": "high",
+      "matching_keywords": [
+        "ACC"
+      ],
+      "support_level": {
+        "type": "upstream",
+        "link_anchor": "upstream"
+      }
+    },
+    {
       "name": "Kia EV6 (Southeast Asia only) 2022-24",
       "make": "Kia",
       "model": "EV6",
@@ -4730,6 +4778,27 @@
       }
     },
     {
+      "name": "Kia Sportage Plug-in Hybrid 2023",
+      "make": "Kia",
+      "model": "Sportage Plug-in Hybrid",
+      "model_original": "Sportage Plug-in Hybrid 2023",
+      "index_key": "kia_sportage_plug_in_hybrid",
+      "variant_info": null,
+      "years": [
+        2023
+      ],
+      "package_requirements": "Smart Cruise Control (SCC)",
+      "package_key_used": "Smart Cruise Control (SCC)",
+      "match_confidence": "high",
+      "matching_keywords": [
+        "ACC"
+      ],
+      "support_level": {
+        "type": "upstream",
+        "link_anchor": "upstream"
+      }
+    },
+    {
       "name": "Kia Stinger 2018-20",
       "make": "Kia",
       "model": "Stinger",
@@ -4968,16 +5037,17 @@
       }
     },
     {
-      "name": "Lexus IS 2022-24",
+      "name": "Lexus IS 2022-25",
       "make": "Lexus",
       "model": "IS",
-      "model_original": "IS 2022-24",
+      "model_original": "IS 2022-25",
       "index_key": "lexus_is",
       "variant_info": null,
       "years": [
         2022,
         2023,
-        2024
+        2024,
+        2025
       ],
       "package_requirements": "All",
       "package_key_used": "All",
@@ -6588,6 +6658,27 @@
       }
     },
     {
+      "name": "Tesla Model 3 (with HW2.5) 2019",
+      "make": "Tesla",
+      "model": "Model 3",
+      "model_original": "Model 3 (with HW2.5) 2019",
+      "index_key": "tesla_model_3",
+      "variant_info": "with HW2.5",
+      "years": [
+        2019
+      ],
+      "package_requirements": "All",
+      "package_key_used": "All--with HW2.5",
+      "match_confidence": "medium",
+      "matching_keywords": [
+        "-"
+      ],
+      "support_level": {
+        "type": "upstream",
+        "link_anchor": "upstream"
+      }
+    },
+    {
       "name": "Tesla Model 3 (with HW3) 2019-23",
       "make": "Tesla",
       "model": "Model 3",
@@ -6656,17 +6747,18 @@
       }
     },
     {
-      "name": "Tesla Model Y (with HW3) 2020-23",
+      "name": "Tesla Model Y (with HW3) 2020-24",
       "make": "Tesla",
       "model": "Model Y",
-      "model_original": "Model Y (with HW3) 2020-23",
+      "model_original": "Model Y (with HW3) 2020-24",
       "index_key": "tesla_model_y",
       "variant_info": "with HW3",
       "years": [
         2020,
         2021,
         2022,
-        2023
+        2023,
+        2024
       ],
       "package_requirements": "All",
       "package_key_used": "All--with HW3",
@@ -6680,13 +6772,14 @@
       }
     },
     {
-      "name": "Tesla Model Y (with HW4) 2024-25",
+      "name": "Tesla Model Y (with HW4) 2023-25",
       "make": "Tesla",
       "model": "Model Y",
-      "model_original": "Model Y (with HW4) 2024-25",
+      "model_original": "Model Y (with HW4) 2023-25",
       "index_key": "tesla_model_y",
       "variant_info": "with HW4",
       "years": [
+        2023,
         2024,
         2025
       ],
@@ -7170,6 +7263,25 @@
       ],
       "package_requirements": "All",
       "package_key_used": "All--Non-US only",
+      "match_confidence": "non_us",
+      "matching_keywords": null,
+      "support_level": {
+        "type": "upstream",
+        "link_anchor": "upstream"
+      }
+    },
+    {
+      "name": "Toyota Corolla Cross Hybrid (Taiwan only) 2026",
+      "make": "Toyota",
+      "model": "Corolla Cross Hybrid",
+      "model_original": "Corolla Cross Hybrid (Taiwan only) 2026",
+      "index_key": "toyota_corolla_cross_hybrid",
+      "variant_info": "Taiwan only",
+      "years": [
+        2026
+      ],
+      "package_requirements": "All",
+      "package_key_used": "All--Taiwan only",
       "match_confidence": "non_us",
       "matching_keywords": null,
       "support_level": {
@@ -7780,16 +7892,19 @@
       }
     },
     {
-      "name": "Toyota Sienna 2021-23",
+      "name": "Toyota Sienna 2021-26",
       "make": "Toyota",
       "model": "Sienna",
-      "model_original": "Sienna 2021-23",
+      "model_original": "Sienna 2021-26",
       "index_key": "toyota_sienna",
       "variant_info": null,
       "years": [
         2021,
         2022,
-        2023
+        2023,
+        2024,
+        2025,
+        2026
       ],
       "package_requirements": "All",
       "package_key_used": "All",
@@ -7798,26 +7913,6 @@
       "support_level": {
         "type": "custom",
         "link_anchor": "secoc-cars-with-recoverable-keys"
-      }
-    },
-    {
-      "name": "Toyota Sienna 2024-25",
-      "make": "Toyota",
-      "model": "Sienna",
-      "model_original": "Sienna 2024-25",
-      "index_key": "toyota_sienna",
-      "variant_info": null,
-      "years": [
-        2024,
-        2025
-      ],
-      "package_requirements": "All",
-      "package_key_used": "All",
-      "match_confidence": "extra_high",
-      "matching_keywords": null,
-      "support_level": {
-        "type": "not compatible",
-        "link_anchor": "can-bus-security"
       }
     },
     {
