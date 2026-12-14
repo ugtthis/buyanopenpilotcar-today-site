@@ -107,6 +107,10 @@
     "confidence": "medium",
     "keywords": ["-"]
   },
+  "All--with HW2.5": {
+    "confidence": "medium",
+    "keywords": ["-"]
+  },
   "All--with HW3": {
     "confidence": "medium",
     "keywords": ["-"]
@@ -192,6 +196,10 @@
     "keywords": null
   },
   "All--Southeast Asia and Europe only": {
+    "confidence": "non_us",
+    "keywords": null
+  },
+  "All--Taiwan only": {
     "confidence": "non_us",
     "keywords": null
   },
