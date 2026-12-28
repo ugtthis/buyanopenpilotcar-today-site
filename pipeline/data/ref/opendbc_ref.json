@@ -5,7 +5,7 @@
     "source": "CARS.md"
   },
   "stats": {
-    "total_cars": 1217,
+    "total_cars": 1220,
     "total_by_make": {
       "Acura": 47,
       "Audi": 50,
@@ -27,7 +27,7 @@
       "MG": 1,
       "Mazda": 23,
       "Nissan": 16,
-      "Peugeot": 7,
+      "Peugeot": 10,
       "Porsche": 8,
       "Ram": 15,
       "Rivian": 6,
@@ -5757,6 +5757,30 @@
         2023,
         2024,
         2025
+      ],
+      "package_requirements": "Adaptive Cruise Control (ACC) & Lane Assist",
+      "package_key_used": "Adaptive Cruise Control (ACC) & Lane Assist",
+      "match_confidence": "high",
+      "matching_keywords": [
+        "ACC",
+        "LKAS"
+      ],
+      "support_level": {
+        "type": "dashcam mode",
+        "link_anchor": "dashcam"
+      }
+    },
+    {
+      "name": "Peugeot 508 2018-20",
+      "make": "Peugeot",
+      "model": "508",
+      "model_original": "508 2018-20",
+      "index_key": "peugeot_508",
+      "variant_info": null,
+      "years": [
+        2018,
+        2019,
+        2020
       ],
       "package_requirements": "Adaptive Cruise Control (ACC) & Lane Assist",
       "package_key_used": "Adaptive Cruise Control (ACC) & Lane Assist",
